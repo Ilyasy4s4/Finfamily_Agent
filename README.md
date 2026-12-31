@@ -155,7 +155,7 @@ Seed demo (password aplikasi Flutter: `Keluarga123`, ruang `ilyas`, bulan berjal
 |---|---|---|
 | `ilyas@example.com` | Ilyas | Kepala Keluarga |
 | `siti.santoso@example.com` | Siti Santoso | Pasangan |
-| `gusti@gmail.com` | Andi Santoso | Anak (jatah Rp1.000.000/bulan) |
+| `gusti@gmail.com` | gusti Santoso | Anak (jatah Rp1.000.000/bulan) |
 
 Angka fixture (sama dengan aplikasi Flutter):
 
